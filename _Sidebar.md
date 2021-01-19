@@ -1,3 +1,3 @@
 - [[Home]]
-  - [[Home]]
-= [Code](https://www.google.com)
+- [[Features]]
+- [[API usage]]
