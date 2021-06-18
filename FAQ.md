@@ -1,7 +1,7 @@
 *You can find the most Frequently Asked Questions here.*
 
 #### Does TornTools collect any of my data?
-TornTools doesn't collect any data as of this date. The user has the option to export their data to TornTools' remote servers to then import them again later on another device.
+TornTools doesn't collect any data as of this date. The user has the option to export their data to TornTools' remote servers to then import them again later on another device. All exported data can be deleted fully.
 
 #### Is my API key safe?
 Yes, TornTools doesn't collect your API key nor does it use the API key for anything else to what's allowed by the user.
