@@ -1,3 +1,4 @@
 - [[Home]]
 - [[Features]]
 - [[API usage]]
+- [[FAQ]]
