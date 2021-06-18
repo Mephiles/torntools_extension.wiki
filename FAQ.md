@@ -1,1 +1,1 @@
-FAQ
+*You can find the most Frequently Asked Questions here.*  
