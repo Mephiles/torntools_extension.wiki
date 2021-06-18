@@ -1,1 +1,1 @@
-*Brought to you by Mephiles[2087524], DeKleineKobini[2114440], and our amazing Discord community.*
+*Brought to you by Mephiles[2087524], DeKleineKobini[2114440], bandirao[1936821], Allo[2316070] and our amazing Discord community.*
