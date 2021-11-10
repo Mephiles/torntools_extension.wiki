@@ -1,5 +1,3 @@
-## Features
-
 ### Popup
 
 - Show user's bars as the icon
