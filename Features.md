@@ -5,7 +5,7 @@
 - **Dashboard**
   - User's bars
   - Cooldowns
-  - Messages, Events, Money-on-hand information
+  - Messages, events, money-on-hand information
 - **Market**
   - Find out items' prices on the market
 - **Stocks**
@@ -15,17 +15,26 @@
 #### Global
 - Align Torn to left
 - Display 'last action' in mini-profiles
+- Hide tutorial boxes.
+- Hide leave and quit buttons.
+- Keep an attack history.
+- Request a revive from a third-party while hospitalized.
+- Change some page titles to be more clear.
 - **Notifications**
   - Events, Messages, Status change, etc.
   - Reaching certain Energy, Nerve, etc. values
   - Travelling, Chaining, Drug cooldowns, etc.
   - NPC loots
+  - Text-to-speech is available.
 - **Chat**
   - Change chat font size
-  - Add a 'search' function  for chats
+  - Add a 'search' function for chats
   - Enable username auto-complete in chats (using TAB)
   - Allow hiding all chats
   - Block [Zalgo](https://www.google.com/search?q=zalgo+text+example) text in chat
+  - Show a timer for the trade chat.
+  - Highlight chats based on the user or a keyword.
+  - Change chat title colors.
 - **Sidebar**
   - Hide level 'upgrade' button and message
   - Add a notes section
@@ -34,8 +43,12 @@
   - Display time until OC
   - Highlight energy/nerve when refill is available
   - Hide chosen icons
-  - Hide chosen Areas links
+  - Hide chosen areas links
+  - Hide gym highlighting.
   - Display achievements' progress on certain pages
+  - Show point value on hover.
+  - Highlight properties area when upkeep goes over a certain value. 
+  - Link related pages to the bar.
 #### Profile
 - Display attack statistics if possible
 - Reformat page heading as 'USERNAME [ID]'
