@@ -2,3 +2,4 @@
 - [[Features]]
 - [[API usage]]
 - [[FAQ]]
+- [[Debugging Instructions]]
