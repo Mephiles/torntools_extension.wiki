@@ -1,4 +1,4 @@
-## General error reporting instructions:
+## General error reporting instructions
 
 We generally use [TornTools Discord server](https://discord.gg/ukyK6f6) for any issue reporting, but [TornTools Torn forum thread](https://www.torn.com/forums.php#/p=threads&f=67&t=16243863&b=0&a=0) is a good place too. Before you post that you have any error, please make sure to include the following information:
 1. Whether you are on PC or mobile.
@@ -8,7 +8,7 @@ We generally use [TornTools Discord server](https://discord.gg/ukyK6f6) for any 
 3. The version of TornTools you are on.
     - This can be found by visiting the changelog section in TornTools preferences page.
 
-## General debugging instructions (for PC and Kiwi Browser):
+## General debugging instructions (for PC and Kiwi Browser)
 1. Open the browser's console.
     - This can be done by pressing F12.
 2. Look for any logs with red background and red X, like this:
