@@ -5,7 +5,7 @@ We generally use [TornTools Discord server](https://discord.gg/ukyK6f6) for any 
 2. The browser you are using.
     - On PC, this could be most browser like the following: Google Chrome, Mozilla Firefox, Brave Browser, Opera, etcetera.
     - On mobile, only a few browsers support extensions and it changes every so often so impossible to list.
-3. The version of TornTools you are on.
+3. The version of TornTools you are on. "Latest version" is not enough, as it depends per browser and which store you used (example: latest version on Chrome is v7.6, latest version on Firefox is v7.6.1 and latest version on Yandex is v6.26).
     - This can be found by visiting the changelog section in TornTools preferences page.
 4. What status is the feature you are having issues with in? Check the Feature Manager section on this page for that.
 
