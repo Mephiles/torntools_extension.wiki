@@ -1,14 +1,41 @@
-## General error reporting instructions
+## Reporting Issues
 
 We generally use [TornTools Discord server](https://discord.gg/ukyK6f6) for any issue reporting, but [TornTools Torn forum thread](https://www.torn.com/forums.php#/p=threads&f=67&t=16243863&b=0&a=0) is a good place too. Before you post that you have any error, please make sure to include the following information:
 1. Whether you are on PC or mobile.
 2. The browser you are using.
-    - On PC, this could be anything: Google Chrome, Mozilla Firefox, Brave Browser, Opera, etcetra.
-    - On mobile, this would be either Kiwi Browser or Yandex Browser as only those 2 browsers support extensions.
+    - On PC, this could be most browser like the following: Google Chrome, Mozilla Firefox, Brave Browser, Opera, etcetera.
+    - On mobile, only a few browsers support extensions and it changes every so often so impossible to list.
 3. The version of TornTools you are on.
     - This can be found by visiting the changelog section in TornTools preferences page.
 
-## General debugging instructions (for PC and Kiwi Browser)
+## Debugging instructions
+
+### Feature Manager
+
+Our feature manager gives an overview of all features configured to run on your current page. It will also show their status:
+
+* green checkmark = OK
+* blue question mark = conditions not met (hover for full reason)
+* orange cross = disabled in your settings
+* red cross = BAD and should show you the error at the top
+
+**Please note that just because the feature manager reports it is OK, doesn't mean that's working as intended.** It just means that no issues occurred in the usual flow. Features often also rely on delayed things or just handle Torn breaking stuff well which could mean that issues are not reported this way.
+
+![image](https://github.com/user-attachments/assets/8a5acf84-40ad-4baf-940e-4502d0d44b61)
+
+![image](https://github.com/user-attachments/assets/3e32b213-ab21-46f1-aff3-b79485a9043f)
+
+#### Configuring the feature manager (should be fine by default, only needed if you changed it)
+
+* Enable " Display running features on every page." (General in Preferences)
+* Disable "Only display failed features."
+* Disable "Hide disabled features."
+* "Hide when there is nothing to display." doesn't matter what's in
+
+![image](https://github.com/user-attachments/assets/b15aed75-a770-4d6c-8abd-a868e2129641)
+
+### Console
+
 1. Open the browser's console.
     - This can be done by pressing F12.
 2. Look for any logs with red background and red X, like this:
