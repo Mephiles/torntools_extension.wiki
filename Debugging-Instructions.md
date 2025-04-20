@@ -7,6 +7,7 @@ We generally use [TornTools Discord server](https://discord.gg/ukyK6f6) for any 
     - On mobile, only a few browsers support extensions and it changes every so often so impossible to list.
 3. The version of TornTools you are on.
     - This can be found by visiting the changelog section in TornTools preferences page.
+4. What status is the feature you are having issues with in? Check the Feature Manager section on this page for that.
 
 ## Debugging instructions
 
