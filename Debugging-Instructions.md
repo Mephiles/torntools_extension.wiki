@@ -1,6 +1,6 @@
 ## Reporting Issues
 
-We generally use [TornTools Discord server](https://discord.gg/ukyK6f6) for any issue reporting, but [TornTools Torn forum thread](https://www.torn.com/forums.php#/p=threads&f=67&t=16243863&b=0&a=0) is a good place too. Before you post that you have any error, please make sure to include the following information:
+We generally use [TornTools Discord server](https://discord.gg/ukyK6f6) for any issue reporting, but [TornTools forum thread](https://www.torn.com/forums.php#/p=threads&f=67&t=16243863&b=0&a=0) is a good place too. Before you post that you have any error, please make sure to include the following information:
 1. Whether you are on PC or mobile.
 2. The browser you are using.
     - On PC, this could be most browser like the following: Google Chrome, Mozilla Firefox, Brave Browser, Opera, etcetera.
