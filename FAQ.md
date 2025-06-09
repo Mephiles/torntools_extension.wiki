@@ -12,4 +12,10 @@ Great! You can submit bugs/suggestions in Github, [TornTools Torn forum thread](
 #### [Some feature] was working fine yesterday but doesn't anymore, what did I do wrong?
 Most likely you didn't do anything wrong. Check the forum if there was a recent Torn update, those tend to break TornTools. You may check your settings to determine if you accidentally turned something off. If you are still uncertain, feel free to check our Discord for any reports on similar cases or ask for help if there are none.
 
+#### Someone is telling my [some storage key] is corrupt.
+Sometimes something goes wrong which corrupts your storage. Most commonly this happens for 'userdata' or 'torndata'. Try force updating the corrupted storage. This can be done in the options, under 'API' (top navigation), after scrolling down a little bit.
+
+![image](https://github.com/user-attachments/assets/a09e60b6-2d97-4e89-ba6e-db5c225fe127)
+
+
 *If you want to expand the list then let one of the developers know.*
