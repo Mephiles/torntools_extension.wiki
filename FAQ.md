@@ -17,5 +17,9 @@ Sometimes something goes wrong which corrupts your storage. Most commonly this h
 
 ![image](https://github.com/user-attachments/assets/a09e60b6-2d97-4e89-ba6e-db5c225fe127)
 
+#### I use <insert any mobile browser>, but it doesn't work as intended
+
+<img width="1065" height="696" alt="image" src="https://github.com/user-attachments/assets/071d76d3-bdaa-4be1-a1b8-ec29a42c7b6e" />
+
 
 *If you want to expand the list then let one of the developers know.*
