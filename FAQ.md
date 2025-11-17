@@ -21,5 +21,26 @@ Sometimes something goes wrong which corrupts your storage. Most commonly this h
 
 <img width="1065" height="696" alt="image" src="https://github.com/user-attachments/assets/071d76d3-bdaa-4be1-a1b8-ec29a42c7b6e" />
 
+#### One of the developers asks me to do a full data dump. How can I do that?
+
+First, make sure it's an actual developer to ask and only share it in private with them. Data dumps include a lot of data that you might not want to share publicly. Our data dump does exclude your API key, but it still includes all your userdata like battlestats and money on hand. These won't be shared or even used outside of development reasons, but be aware what you are sharing.
+
+1. Open the TornTools settings through the popup.
+2. Open the devtools console
+  * This can be done by pressing F12.
+3. Execute the following command in the console tab:
+```js
+JSON.stringify(await ttStorage.get().then(storage => {
+    Object.values(storage.api).forEach((x) => {
+        if (!("key" in x) || !x.key) return;
+
+        if (x.key.startsWith("TS_")) x.key = `TS_<redacted:${x.key.length - 3}>`
+        else x.key = `<redacted:${x.key.length}>`
+    })
+    return storage;
+}));
+```
+4. Copy the result using the provided button, otherwise you'll lose some data due to the size.
+5. Send this to the developer that requested this.
 
 *If you want to expand the list then let one of the developers know.*
