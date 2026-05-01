@@ -33,17 +33,8 @@ First, make sure it's an actual developer to ask and only share it in private wi
   * This can be done by pressing F12.
 3. Execute the following command in the console tab:
 ```js
-JSON.stringify(await ttStorage.get().then(storage => {
-    Object.values(storage.api).forEach((x) => {
-        if (!("key" in x) || !x.key) return;
-
-        if (x.key.startsWith("TS_")) x.key = `TS_<redacted:${x.key.length - 3}>`
-        else x.key = `<redacted:${x.key.length}>`
-    })
-    return storage;
-}));
+DebugFunctions.fullDataDump()
 ```
-4. Copy the result using the provided button, otherwise you'll lose some data due to the size.
-5. Send this to the developer that requested this.
+4. Depending on your download settings, this should download a file automatically. If it doesn't go back to the settings page and finish the download process.
 
 *If you want to expand the list then let one of the developers know.*
