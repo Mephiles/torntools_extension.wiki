@@ -35,6 +35,11 @@ First, make sure it's an actual developer to ask and only share it in private wi
 ```js
 DebugFunctions.fullDataDump()
 ```
+or when asked for use this alternative for even more information
+```js
+DebugFunctions.fullDataDump(true)
+```
+
 4. Depending on your download settings, this should download a file automatically. If it doesn't go back to the settings page and finish the download process.
 
 *If you want to expand the list then let one of the developers know.*
