@@ -35,7 +35,7 @@ First, make sure it's an actual developer to ask and only share it in private wi
 ```js
 DebugFunctions.fullDataDump()
 ```
-or when asked for use this alternative for even more information
+or when asked explicitly for the alternative for even more information:
 ```js
 DebugFunctions.fullDataDump(true)
 ```
