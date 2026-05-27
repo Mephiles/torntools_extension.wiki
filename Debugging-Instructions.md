@@ -43,3 +43,9 @@ Our feature manager gives an overview of all features configured to run on your 
 ![Sample Error](https://i.imgur.com/qft3BtO.png)
 3. Screenshot those logs and post them in the Discord server in #bugs (you can also post them on the TornTools Torn forum thread). **Be sure to censor your API key**, if it is in those screenshots.
 Any of our developers may contact you for additional information. **Never provide your API key to anyone.**
+
+#### of the background or popup in Firefox
+
+1. Visit about:debugging#/runtime/this-firefox
+2. Click 'Inspect' for TornTools
+3. go to step 2. from the general instructions
