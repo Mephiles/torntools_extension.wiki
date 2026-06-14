@@ -37,7 +37,7 @@ DebugFunctions.fullDataDump()
 ```
 or when asked explicitly for the alternative for even more information:
 ```js
-DebugFunctions.fullDataDump(true)
+DebugFunctions.fullDataDump(false)
 ```
 
 4. Depending on your download settings, this should download a file automatically. If it doesn't go back to the settings page and finish the download process.
