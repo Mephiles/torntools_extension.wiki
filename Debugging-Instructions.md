@@ -49,7 +49,7 @@ Any of our developers may contact you for additional information. **Never provid
 1. Visit chrome://extensions
 2. Enable 'Developer mode' (top right)
 3. Click the required view linked under TornTools
-  a. the background is called 'service worker' here
+  * the background is called 'service worker' here
 4. go to step 2. from the general instructions
 
 #### of the background or popup in Firefox
