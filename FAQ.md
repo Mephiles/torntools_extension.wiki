@@ -13,7 +13,9 @@ Great! You can submit bugs/suggestions in Github, [TornTools Torn forum thread](
 Most likely you didn't do anything wrong. Check the forum if there was a recent Torn update, those tend to break TornTools. You may check your settings to determine if you accidentally turned something off. If you are still uncertain, feel free to check our Discord for any reports on similar cases or ask for help if there are none.
 
 #### Can I use TornTools on TornPDA?
-No. TornPDA supports userscripts, but there is a distinct difference between userscripts and extensions. This difference means there is no compatibility, and there is unlikely ever to be.
+Kind of, as TornPDA supports userscripts but not extensions. Our main product is an extension and thus not supported. However, we also offer a select amount of features as userscripts. 
+
+All these userscripts can be found in [the TornTools script set on GreasyFork](https://greasyfork.org/en/scripts?set=595164). Not every feature exists as userscript. You can always request for us to create those. We only deny those that are simply not possible to exist as userscript without major userscript specific code (like stakeouts and notifications).
 
 #### Someone is telling my [some storage key] is corrupt.
 Sometimes something goes wrong which corrupts your storage. Most commonly this happens for 'userdata' or 'torndata'. Try force updating the corrupted storage. This can be done in the options, under 'API' (top navigation), after scrolling down a little bit.
