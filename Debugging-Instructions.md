@@ -35,6 +35,18 @@ Our feature manager gives an overview of all features configured to run on your 
 
 ![image](https://github.com/user-attachments/assets/b15aed75-a770-4d6c-8abd-a868e2129641)
 
+### Popup
+
+Our popup shows 2 important pieces of information, which you should include in most reports:
+* Is there an API error?  
+  <img width="539" height="209" alt="image" src="https://github.com/user-attachments/assets/e7da032f-fc13-4354-898a-c21c4c1a62fd" />
+* When was the latest sucesfull data update?  
+  <img width="539" height="187" alt="image" src="https://github.com/user-attachments/assets/acf6d32b-c8bd-404a-8aa7-b93644f9ed29" />
+
+In case you don't know where you can find the popup, it depends on your browser:
+* [Mozilla Firefox](https://support.mozilla.org/en-US/kb/extensions-button)
+* [Google Chrome](https://www.pcworld.com/article/693465/how-to-pin-an-extension-to-chromes-toolbar.html) (and derivatives like Microsoft Edge and Brave)
+
 ### Console
 
 1. Open the browser's console.
